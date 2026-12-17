@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack 3 Hoodies Premium – 399 DH</title>
+<meta name="description" content="Pack de 3 hoodies premium : noir, bordeaux, vert kaki. Tailles M à 3XL. 399 DH.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16161a;--bone:#f5f4f1;--wine:#7a1426;--wine-d:#5c0f1d;--kaki:#7c8461;--line:#dedbd4;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,sans-serif;background:var(--bone);color:var(--ink);line-height:1.7;-webkit-text-size-adjust:100%}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h1,h2{line-height:1.25;font-weight:900}
+h2{font-size:clamp(24px,5vw,34px);margin-bottom:24px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--white)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.brand{font-weight:900;font-size:18px;letter-spacing:.3px}
+.lang{display:flex;border:1px solid #555;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#bbb;font:600 14px 'Cairo',sans-serif;padding:6px 16px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--white);color:var(--ink)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--wine);outline-offset:2px}
+
+/* hero */
+.hero{padding:32px 0 56px}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.hero h1{font-size:clamp(34px,8vw,60px)}
+.hero h1 em{font-style:normal;color:var(--wine)}
+.hero p.lead{font-size:18px;max-width:46ch;margin-top:14px;color:#444}
+.price{display:flex;align-items:baseline;gap:10px;margin:22px 0}
+.price strong{font-size:52px;font-weight:900;color:var(--wine);line-height:1}
+.price span{font-size:20px;font-weight:700}
+.price small{font-size:15px;color:#666}
+.btn{display:inline-block;background:var(--wine);color:var(--white);text-decoration:none;font:800 18px 'Cairo',sans-serif;padding:15px 34px;border:0;border-radius:10px;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--wine-d)}
+.media{border-radius:16px;overflow:hidden;background:var(--white);border:1px solid var(--line)}
+.media img,.media video{width:100%;height:auto}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;min-height:300px;padding:20px;border:2px dashed #b9b5ab;border-radius:16px;color:#777;font-weight:600;background:repeating-linear-gradient(45deg,#f0eee9,#f0eee9 12px,#f7f6f3 12px,#f7f6f3 24px)}
+
+/* colors */
+.colors{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.color{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 10px;text-align:center;font-weight:700}
+.dot{width:52px;height:52px;border-radius:50%;margin:0 auto 10px;border:3px solid var(--white);box-shadow:0 0 0 1px var(--line)}
+
+/* features */
+.feat{list-style:none;display:grid;gap:14px}
+.feat li{display:flex;gap:14px;align-items:flex-start;background:var(--white);border-inline-start:5px solid var(--wine);border-radius:10px;padding:16px 18px;font-weight:600}
+.feat svg{flex:none;width:24px;height:24px;margin-top:3px;stroke:var(--wine);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* sizes */
+.sizes{display:flex;flex-wrap:wrap;gap:10px}
+.sizes span{min-width:64px;text-align:center;padding:10px 16px;border:2px solid var(--ink);border-radius:8px;font-weight:800}
+
+/* gallery */
+.gal{display:grid;gap:16px}
+.detail{max-width:440px;margin:0 auto}
+
+/* order */
+.order{background:var(--ink);color:var(--white)}
+.order h2{color:var(--white)}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+input,select{font:600 16px 'Cairo',sans-serif;padding:13px 14px;border-radius:8px;border:2px solid #444;background:#24242a;color:var(--white);width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.total{display:flex;justify-content:space-between;border-top:1px solid #444;padding-top:14px;font-weight:800;font-size:20px}
+.order .btn{width:100%;text-align:center;background:#25d366;color:#0b2b17}
+.order .btn:hover{background:#1fb558}
+.note{font-size:14px;color:#aaa}
+.ok{background:#16351f;border:1px solid #25d366;color:#c9f5d6;border-radius:10px;padding:16px;font-weight:700}
+footer{padding:28px 0 96px;text-align:center;font-size:14px;color:#666}
+
+/* sticky mobile CTA */
+.sticky{position:fixed;inset:auto 0 0 0;z-index:30;background:var(--white);border-top:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sticky b{font-size:20px;color:var(--wine)}
+.sticky .btn{padding:11px 26px;font-size:16px}
+
+@media(min-width:800px){
+ .hero .wrap{grid-template-columns:1fr 1fr;gap:48px}
+ .gal{grid-template-columns:1fr 1fr}
+ .sticky{display:none}
+ footer{padding-bottom:28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <div class="brand">PACK HOODIES</div>
+  <div class="lang" role="group" aria-label="Langue / اللغة">
+    <button type="button" data-lang="ar" aria-pressed="true">العربية</button>
+    <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+  </div>
+</div></header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero"><div class="wrap">
+  <div>
+    <h1 data-t="h1">پاك 3 هوديات <em>دافيين وشيك</em></h1>
+    <p class="lead" data-t="lead">ثلاثة ألوان، خامة مريحة، وشعار مطرز على الصدر. ستايل واحد يمشي معاك للخدمة، للخرجة وللراحة.</p>
+    <div class="price"><strong>399</strong><span data-t="dh">درهم</span><small data-t="for3">لـ 3 هوديات</small></div>
+    <a class="btn" href="#order" data-t="cta">اطلب دابا</a>
+  </div>
+  <!-- 👇 صورة الهيرو: حط الرابط المباشر ديالها فـ IMAGES.hero (فآخر الصفحة) -->
+  <div class="media" data-img="hero"></div>
+</div></section>
+
+<!-- ============ COLORS ============ -->
+<section style="padding-top:0"><div class="wrap">
+  <h2 data-t="h_colors">3 ألوان فباك واحد</h2>
+  <div class="colors">
+    <div class="color"><div class="dot" style="background:#151515"></div><span data-t="c_black">كحل</span></div>
+    <div class="color"><div class="dot" style="background:#7a1426"></div><span data-t="c_wine">بوردو</span></div>
+    <div class="color"><div class="dot" style="background:#7c8461"></div><span data-t="c_kaki">كاكي</span></div>
+  </div>
+</div></section>
+
+<!-- ============ FEATURES ============ -->
+<section style="background:#ebe9e3"><div class="wrap">
+  <h2 data-t="h_feat">علاش هاد الپاك؟</h2>
+  <ul class="feat">
+    <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span data-t="f1">تصميم بريميوم مع شعار مطرز على الصدر</span></li>
+    <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span data-t="f2">خامة مريحة وناعمة، كاب مدوبلة بحبلين</span></li>
+    <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span data-t="f3">قصة عصرية تمشي مع الجينز أو الجوڭينغ</span></li>
+    <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span data-t="f4">مونطوني كبيشو مدوبلة، جيب أمامي كبير</span></li>
+    <li><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg><span data-t="f5">3 هوديات فطلب واحد: جدد الدريسينغ ديالك</span></li>
+  </ul>
+</div></section>
+
+<!-- ============ VIDEO ============ -->
+<section><div class="wrap">
+  <h2 data-t="h_video">شوف الهودي عن قرب</h2>
+  <!-- 👇 صورة التفاصيل: IMAGES.detail -->
+  <div class="media detail" data-img="detail"></div>
+</div></section>
+
+<!-- ============ GALLERY ============ -->
+<section style="padding-top:0"><div class="wrap">
+  <div class="gal">
+    <!-- 👇 صورة 2: IMAGES.banner1 -->
+    <div class="media" data-img="banner1"></div>
+    <!-- 👇 صورة 3: IMAGES.banner2 -->
+    <div class="media" data-img="banner2"></div>
+  </div>
+</div></section>
+
+<!-- ============ SIZES ============ -->
+<section style="background:#ebe9e3"><div class="wrap">
+  <h2 data-t="h_sizes">المقاسات المتوفرة</h2>
+  <div class="sizes"><span>M</span><span>L</span><span>XL</span><span>2XL</span><span>3XL</span></div>
+</div></section>
+
+<!-- ============ ORDER ============ -->
+<section class="order" id="order"><div class="wrap">
+  <h2 data-t="h_order">طلب الپاك</h2>
+  <form id="f" novalidate>
+    <label><span data-t="l_name">الاسم الكامل</span><input name="name" required autocomplete="name"></label>
+    <label><span data-t="l_phone">رقم الهاتف</span><input name="phone" type="tel" inputmode="tel" required autocomplete="tel"></label>
+    <label><span data-t="l_city">المدينة</span><input name="city" required autocomplete="address-level2"></label>
+    <div class="row">
+      <label><span data-t="l_size">المقاس</span>
+        <select name="size"><option>M</option><option>L</option><option selected>XL</option><option>2XL</option><option>3XL</option></select></label>
+      <label><span data-t="l_qty">عدد الپاكات</span>
+        <select name="qty"><option>1</option><option>2</option><option>3</option></select></label>
+    </div>
+    <div class="total"><span data-t="total">المجموع</span><span id="tot">399 DH</span></div>
+    <button class="btn" type="submit" data-t="send">أكد الطلب</button>
+    <p class="note" data-t="note">الأداء عند الاستلام.</p>
+    <p class="ok" id="ok" role="status" hidden></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 · Pack Hoodies</div></footer>
+
+<div class="sticky">
+  <b>399 DH</b>
+  <a class="btn" href="#order" data-t="cta">اطلب دابا</a>
+</div>
+
+<script>
+/* ====================================================
+   ✏️ بدل غير هاد القسم: حط الروابط المباشرة ديال التصاور
+   ✏️ Modifiez uniquement cette section : collez vos liens directs
+   ==================================================== */
+const IMAGES = {
+  hero:    "https://i.ibb.co/v4zbD1Rm/Stacked-Trio-of-Polo-Logo-Hoodies.jpg",
+  banner1: "https://i.ibb.co/WNDBmpTz/hoodies-pack-01.jpg",
+  banner2: "https://i.ibb.co/RpY0hg2Q/hoodies-pack-08.jpg",
+  detail:  "https://i.ibb.co/yFQ3tRQh/Premium-Hoodies-Craftsmanship-in-Detail.png"
+};
+const WHATSAPP  = "212726182742"; // رقم الواتساب بلا + وبلا صفر
+const TELEGRAM_TOKEN = "9222950156";        // 👈 التوكن ديال البوت (من @BotFather)
+const TELEGRAM_CHAT  = "8346100459";        // 👈 الـ ID ديالك (من @userinfobot)
+const WEB3FORMS_KEY = "";         // 👈 الحل الأسهل: الكود اللي كيجيك فالإيميل من web3forms.com
+const CALLMEBOT_KEY = "";         // 👈 حط هنا الـ APIKEY اللي كيعطيك CallMeBot (شوف الشرح)
+const PRICE     = 399;
+/* ==================================================== */
+
+const T = {
+ ar:{h1:'پاك 3 هوديات <em>دافيين وشيك</em>',lead:'ثلاثة ألوان، خامة مريحة، وشعار مطرز على الصدر. ستايل واحد يمشي معاك للخدمة، للخرجة وللراحة.',dh:'درهم',for3:'لـ 3 هوديات',cta:'اطلب دابا',
+  h_colors:'3 ألوان فباك واحد',c_black:'كحل',c_wine:'بوردو',c_kaki:'كاكي',h_feat:'علاش هاد الپاك؟',
+  f1:'تصميم بريميوم مع شعار مطرز على الصدر',f2:'خامة مريحة وناعمة، كاب مدوبلة بحبلين',f3:'قصة عصرية تمشي مع الجينز أو الجوڭينغ',f4:'مونطوني كبيشو مدوبلة، جيب أمامي كبير',f5:'3 هوديات فطلب واحد: جدد الدريسينغ ديالك',
+  h_video:'شوف التفاصيل عن قرب',h_sizes:'المقاسات المتوفرة',h_order:'طلب الپاك',l_name:'الاسم الكامل',l_phone:'رقم الهاتف',l_city:'المدينة',l_size:'المقاس',l_qty:'عدد الپاكات',total:'المجموع',send:'أكد الطلب',note:'الأداء عند الاستلام.',
+  ph_img:'حط هنا رابط التصويرة',done:'تم تسجيل طلبك ✅ غنتاصلو بيك قريبا باش نأكدو التوصيل. شكرا!',fail:'وقع مشكل فالإرسال، عاود حاول من فضلك.',err:'عمر جميع الخانات من فضلك.',cur:'DH',
+  msg:(d)=>`سلام، بغيت نطلب پاك 3 هوديات\nالاسم: ${d.name}\nالهاتف: ${d.phone}\nالمدينة: ${d.city}\nالمقاس: ${d.size}\nعدد الپاكات: ${d.qty}\nالمجموع: ${d.tot} DH`},
+ fr:{h1:'Pack de 3 hoodies <em>chauds et stylés</em>',lead:'Trois couleurs, un tissu confortable et un logo brodé sur la poitrine. Un seul style pour le travail, les sorties et la détente.',dh:'DH',for3:'les 3 hoodies',cta:'Commander',
+  h_colors:'3 couleurs dans un seul pack',c_black:'Noir',c_wine:'Bordeaux',c_kaki:'Vert kaki',h_feat:'Pourquoi ce pack ?',
+  f1:'Design premium avec logo brodé sur la poitrine',f2:'Tissu doux et confortable, capuche doublée avec cordons',f3:'Coupe moderne, facile à associer avec un jean ou un jogging',f4:'Poche kangourou spacieuse',f5:'3 hoodies en une seule commande pour renouveler votre dressing',
+  h_video:'Découvrez les détails de près',h_sizes:'Tailles disponibles',h_order:'Commander le pack',l_name:'Nom complet',l_phone:'Téléphone',l_city:'Ville',l_size:'Taille',l_qty:'Nombre de packs',total:'Total',send:'Confirmer la commande',note:'Paiement à la livraison.',
+  ph_img:'Collez ici le lien de l’image',done:'Votre commande est bien enregistrée ✅ Nous vous appellerons bientôt pour confirmer la livraison. Merci !',fail:'Échec de l’envoi, veuillez réessayer.',err:'Merci de remplir tous les champs.',cur:'DH',
+  msg:(d)=>`Bonjour, je souhaite commander le pack de 3 hoodies\nNom : ${d.name}\nTéléphone : ${d.phone}\nVille : ${d.city}\nTaille : ${d.size}\nNombre de packs : ${d.qty}\nTotal : ${d.tot} DH`}
+};
+let lang='ar';
+
+function media(){
+  document.querySelectorAll('[data-img]').forEach(el=>{
+    const url=IMAGES[el.dataset.img];
+    el.className=url?'media':'ph';
+    el.innerHTML=url?`<img src="${url}" alt="Pack 3 hoodies" loading="lazy">`:T[lang].ph_img+` (${el.dataset.img})`;
+  });
+}
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l;
+  document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-t]').forEach(el=>{el.innerHTML=T[l][el.dataset.t]});
+  document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  media();total();
+}
+function total(){document.getElementById('tot').textContent=(PRICE*f.qty.value)+' DH'}
+const f=document.getElementById('f');
+f.qty.addEventListener('change',total);
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const d=Object.fromEntries(new FormData(f));
+  if(!d.name.trim()||!d.phone.trim()||!d.city.trim()){alert(T[lang].err);return}
+  d.tot=PRICE*d.qty;
+  const text=T[lang].msg(d);
+  const ok=document.getElementById('ok'),btn=f.querySelector('button');
+  if(!TELEGRAM_TOKEN&&!WEB3FORMS_KEY&&!CALLMEBOT_KEY){ /* احتياطي: كيفتح الواتساب للكليان حتى تحط الـ APIKEY */
+    window.open('https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(text),'_blank');return}
+  btn.disabled=true;
+  try{
+    if(TELEGRAM_TOKEN&&TELEGRAM_CHAT){
+      const r=await fetch('https://api.telegram.org/bot'+TELEGRAM_TOKEN+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({chat_id:TELEGRAM_CHAT,text:'🛍️ طلبية جديدة\n\n'+text})});
+      const j=await r.json();if(!j.ok)throw new Error('send');
+    }
+    if(WEB3FORMS_KEY){
+      const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+        body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:'🛍️ طلبية جديدة – '+d.name,from_name:'Pack Hoodies',name:d.name,phone:d.phone,city:d.city,size:d.size,qty:d.qty,total:d.tot+' DH'})});
+      const j=await r.json();if(!j.success)throw new Error('send');
+    }
+    if(CALLMEBOT_KEY)await fetch('https://api.callmebot.com/whatsapp.php?phone='+WHATSAPP+'&apikey='+CALLMEBOT_KEY+'&text='+encodeURIComponent(text),{mode:'no-cors'});
+    ok.textContent=T[lang].done;ok.hidden=false;f.reset();total();
+  }catch(err){ok.textContent=T[lang].fail;ok.hidden=false}
+  btn.disabled=false;
+});
+setLang('ar');
+</script>
+</body>
+</html>
